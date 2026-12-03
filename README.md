@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Gravity Co provides flexible, fully furnished co‑living and rental accommodations across London and Reading. It offers a community‑focused living experience with built‑in amenities, flexible lease terms, and support services for professionals, students, and corporate housing. The company emphasizes flexibility, personal wellbeing, and professional growth, aiming to simplify moving and living for a global generation.
+Gravity Co provides flexible, community‑focused co‑living accommodations across London and Reading. Offering fully furnished homes, short‑stay and long‑term options, they aim to simplify moving for professionals and students with all‑inclusive pricing, built‑in community events, and support services. The company rebranded from Gravity Co‑Living to reflect a broader range of stay types and a mission to make urban living more adaptable and connected.
 
 **Areas:** Co‑Living · Real Estate · Flexible Housing · Community · London
 
@@ -74,7 +74,7 @@ Everything profiled for Gravity Co is published on APIs.io rather than in this r
 
 ### APIs (1)
 
-- [Gravity Co API](https://apis.io/apis/gravitycoliving/gravity-co-api/) — API for Gravity Co's co‑living platform, as described on the developer portal.
+- [Gravity Co API](https://apis.io/apis/gravitycoliving/gravity-co-api/) — Gravity Co provides a web presence but no public machine‑readable API was discovered.
 
 ### Published properties
 
@@ -91,15 +91,14 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://gravityco.co)
-- [Documentation](https://gravityco.co/about-us/)
-- [Support](https://gravityco.co/enquiries/)
+- [Documentation](https://developer.gravityco.co/)
 - [Blog](https://gravityco.co/blog/)
 - [Terms of service](https://gravityco.co/terms-and-conditions/)
 - [Privacy policy](https://gravityco.co/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 11.4** — emerging · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 10.4** — minimal · rubric 0.30.0 · scored 2026-12-03
 
 | Facet | Score |
 |---|---|
@@ -107,7 +106,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 16.7 |
+| Developer ergonomics | 11.9 |
 | Access clarity | 17.0 |
 
 **Agent readiness 3.0** — human-only
